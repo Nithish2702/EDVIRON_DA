@@ -1,0 +1,5 @@
+Payment Method,Total_Transactions,GMV,ERP_Revenue,Edviron_Net_Revenue,Successful,Success_Rate_%
+credit_card,8,223292.55,0.0,-184299.72915,8,100.0
+net_banking,1,34341.52,7.0,-2396.9064,1,100.0
+upi,37,892475.3200000001,0.0,74.0,37,100.0
+upi_credit_card,2,144911.8,0.0,4.0,2,100.0
